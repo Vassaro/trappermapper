@@ -47,10 +47,16 @@
 			"title": "Vandringsstigar"
 		},
 		"seaactivities": {
-			"title": "Sjöaktiviteter"
+			"title": "Sjöaktiviteter",
+			"moorings": "Naturhamnar"
 		},
 		"misc": {
-			"title": "Övrigt"
+			"title": "Övrigt",
+			"beaches": "Badplatser",
+			"toilets": "Dass",
+			"trashrooms": "Soprum",
+			"chargeboxes": "Laddskåp",
+			"areas": "Ängar, byar och områden"
 		}
 	}
 }

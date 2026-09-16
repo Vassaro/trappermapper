@@ -36,7 +36,7 @@ export class LayerTreeControl {
                     await this.loadLayers(layer.children);
                 }
                 if (layer.source) {
-                    // await this.loadGeoJsonLayer(layer);
+                    await this.loadGeoJsonLayer(layer);
                 }
             }
         }
@@ -45,8 +45,17 @@ export class LayerTreeControl {
     /* 
      * Load geojson layer as defined in layer
      */
-    loadGeoJsonLayer(layer) {
+    async loadGeoJsonLayer(layer) {
         // TODO
+        const response = await fetch("./js/data/" + layer.source);
+        
+        if (!response.ok) {
+            throw new Error(`Could not load layer configuration: ${response.status}`);
+        }
+
+        const object = await response.json();
+
+        L.geoJSON(object).addTo(this.map);
     }
 
     /*
@@ -55,7 +64,6 @@ export class LayerTreeControl {
     renderTree() {
         this.container.innerHTML = "";
         for (const layer of this.config.layers) {
-            console.log(layer)
             if (!layer.skip) {
                 this.container.appendChild(this.createNode(layer));
             }

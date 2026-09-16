@@ -48,7 +48,7 @@
             "children": [
                 {
                     "id": "trapper",
-                    "source": "example.geojson",
+                    "source": "trapper.geojson",
                     "skip": false
                 },
                 {
@@ -66,22 +66,61 @@
         {
             "id": "activitysites",
             "skip": false,
+            "source": "activitySites.geojson",
             "children": []
         },
         {
             "id": "hikingtrails",
             "skip": false,
+            "source": "trails.geojson",
             "children": []
         },
         {
             "id": "seaactivities",
             "skip": false,
-            "children": []
+            "children": [
+                {
+                    "id": "moorings",
+                    "source": "moorings.geojson",
+                    "skip": false
+                }                
+            ]
         },
         {
             "id": "misc",
             "skip": false,
-            "children": []
+            "children": [
+                {
+                    "id": "areas",
+                    "source": "areas.geojson",
+                    "skip": true
+                },
+                {
+                    "id": "beaches",
+                    "source": "beaches.geojson",
+                    "skip": false
+                },
+                {
+                    "id": "chargeboxes",
+                    "source": "chargeboxes.geojson",
+                    "skip": false
+                },
+                {
+                    "id": "toilets",
+                    "source": "toilets.geojson",
+                    "skip": false
+                },
+                {
+                    "id": "trashrooms",
+                    "source": "trashrooms.geojson",
+                    "skip": false
+                },
+                {
+                    "id": "areas",
+                    "source": "areas.geojson",
+                    "skip": false
+                }
+            ]
         }
     ]
 }
