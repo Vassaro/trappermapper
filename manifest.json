@@ -1,10 +1,19 @@
 {
-  "name": "Trappermapper - PWA test",
-  "icons": [
-    {
-      "src": "icons/hollyrosa-square.png",
-      "type": "image/png",
-      "sizes": "512x512"
-    }
-  ]
+    "name": "Trappermapper - PWA test",
+    "icons": [
+        {
+            "src": "./img/hollyrosa-square.png",
+            "type": "image/png",
+            "sizes": "512x512"
+        },
+        {
+            "src": "./img/hollyrosa-square.png",
+            "type": "image/png",
+            "sizes": "192x192"
+        }
+    ],
+    "start_url": "/",
+    "display_override": ["minimal-ui"],
+    "display": "standalone",
+    "prefer_related_applications": false
 }
