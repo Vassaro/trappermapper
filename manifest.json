@@ -1,0 +1,10 @@
+{
+  "name": "Trappermapper",
+  "icons": [
+    {
+      "src": "icons/hollyrosa-square.png",
+      "type": "image/png",
+      "sizes": "200x200"
+    }
+  ]
+}
