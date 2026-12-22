@@ -1,10 +1,10 @@
 {
-  "name": "Trappermapper",
+  "name": "Trappermapper - PWA test",
   "icons": [
     {
       "src": "icons/hollyrosa-square.png",
       "type": "image/png",
-      "sizes": "200x200"
+      "sizes": "512x512"
     }
   ]
 }
