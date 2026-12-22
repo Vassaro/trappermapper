@@ -1,5 +1,6 @@
 {
-    "name": "Trappermapper - PWA test",
+    "name": "Vässarö Trappermapper",
+    "short_name": "Trappermapper",
     "icons": [
         {
             "src": "./img/hollyrosa-square.png",
@@ -12,7 +13,7 @@
             "sizes": "192x192"
         }
     ],
-    "start_url": "/",
+    "start_url": "./index.html",
     "display_override": ["minimal-ui"],
     "display": "standalone",
     "prefer_related_applications": false
